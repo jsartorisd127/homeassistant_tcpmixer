@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {"user": {"title": "Connect to mixer", "description": "Enter the mixer TCP host and port.", "data": {"host": "Host", "port": "TCP port"}}},
+    "abort": {"already_configured": "This mixer is already configured."}
+  },
+  "options": {
+    "step": {"init": {
+      "title": "Mixer channel selection",
+      "description": "Choose which channel entities Home Assistant creates.",
+      "data": {
+        "input_mono": "Mono inputs (all or selected numbers)",
+        "input_stereo": "Enable stereo input",
+        "output_stereo": "Enable stereo output",
+        "output_mix": "Mix outputs (all or selected numbers)",
+        "output_matrix": "Matrix outputs (all or selected numbers)",
+        "mute": "Create mute switches",
+        "fader": "Create fader controls",
+        "scan_interval": "Polling interval (seconds)"
+      }
+    }},
+    "abort": {"invalid_selection": "One or more channel selections are invalid."}
+  }
+}
